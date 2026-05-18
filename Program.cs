@@ -19,7 +19,8 @@ class Program
             Console.WriteLine("---------------------------------------------");
             Console.Write("Select a model (1-4): ");
 
-            string choice = Console.ReadLine();
+            // ?? "" lagane se CS8600 warning khatam ho gayi
+            string choice = Console.ReadLine() ?? "";
 
             try
             {
@@ -56,42 +57,43 @@ class Program
     static void RunMM1()
     {
         Console.Write("Enter lambda (arrival rate): ");
-        double lambda = double.Parse(Console.ReadLine());
+        // ?? "0" lagane se CS8604 warning khatam ho gayi
+        double lambda = double.Parse(Console.ReadLine() ?? "0");
         Console.Write("Enter mu (service rate): ");
-        double mu = double.Parse(Console.ReadLine());
+        double mu = double.Parse(Console.ReadLine() ?? "0");
 
         MM1_Queue mm1 = new MM1_Queue(lambda, mu); // Uses existing class
-        mm1.PrintResults(); //
+        mm1.PrintResults(); 
         Pause();
     }
 
     static void RunMG1()
     {
         Console.Write("Enter lambda (arrival rate): ");
-        double lambda = double.Parse(Console.ReadLine());
+        double lambda = double.Parse(Console.ReadLine() ?? "0");
         Console.Write("Enter mu (service rate): ");
-        double mu = double.Parse(Console.ReadLine());
+        double mu = double.Parse(Console.ReadLine() ?? "0");
         Console.Write("Enter service time variance: ");
-        double variance = double.Parse(Console.ReadLine());
+        double variance = double.Parse(Console.ReadLine() ?? "0");
 
         MG1_Queue mg1 = new MG1_Queue(lambda, mu, variance); // Uses existing class
-        mg1.PrintResults(); //
+        mg1.PrintResults(); 
         Pause();
     }
 
     static void RunGG1()
     {
         Console.Write("Enter lambda (arrival rate): ");
-        double lambda = double.Parse(Console.ReadLine());
+        double lambda = double.Parse(Console.ReadLine() ?? "0");
         Console.Write("Enter mu (service rate): ");
-        double mu = double.Parse(Console.ReadLine());
+        double mu = double.Parse(Console.ReadLine() ?? "0");
         Console.Write("Enter Ca^2 (arrival variability): ");
-        double ca2 = double.Parse(Console.ReadLine());
+        double ca2 = double.Parse(Console.ReadLine() ?? "0");
         Console.Write("Enter Cs^2 (service variability): ");
-        double cs2 = double.Parse(Console.ReadLine());
+        double cs2 = double.Parse(Console.ReadLine() ?? "0");
 
         GG1_Queue gg1 = new GG1_Queue(lambda, mu, ca2, cs2); // Uses existing class
-        gg1.PrintResults(); //
+        gg1.PrintResults(); 
         Pause();
     }
 
