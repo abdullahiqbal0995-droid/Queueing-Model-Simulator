@@ -1,0 +1,56 @@
+D:\Queue management system\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.GeneratedMSBuildEditorConfig.editorconfig
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.AssemblyInfoInputs.cache
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.AssemblyInfo.cs
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.csproj.CoreCompileInputs.cache
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.MvcApplicationPartsAssemblyInfo.cache
+D:\Queue management system\bin\Debug\net10.0\appsettings.Development.json
+D:\Queue management system\bin\Debug\net10.0\appsettings.json
+D:\Queue management system\bin\Debug\net10.0\Queue management systme.staticwebassets.endpoints.json
+D:\Queue management system\bin\Debug\net10.0\Queue management systme.exe
+D:\Queue management system\bin\Debug\net10.0\Queue management systme.deps.json
+D:\Queue management system\bin\Debug\net10.0\Queue management systme.runtimeconfig.json
+D:\Queue management system\bin\Debug\net10.0\Queue management systme.dll
+D:\Queue management system\bin\Debug\net10.0\Queue management systme.pdb
+D:\Queue management system\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Queue management system\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Queue management system\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Queue management system\obj\Debug\net10.0\scopedcss\bundle\Queue management systme.styles.css
+D:\Queue management system\obj\Debug\net10.0\staticwebassets.build.json
+D:\Queue management system\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Queue management system\obj\Debug\net10.0\staticwebassets.development.json
+D:\Queue management system\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Queue management system\obj\Debug\net10.0\swae.build.ex.cache
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.dll
+D:\Queue management system\obj\Debug\net10.0\refint\Queue management systme.dll
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.pdb
+D:\Queue management system\obj\Debug\net10.0\Queue management systme.genruntimeconfig.cache
+D:\Queue management system\obj\Debug\net10.0\ref\Queue management systme.dll
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\appsettings.Development.json
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\appsettings.json
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\Queue management systme.staticwebassets.endpoints.json
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\Queue management systme.exe
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\Queue management systme.deps.json
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\Queue management systme.runtimeconfig.json
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\Queue management systme.dll
+C:\Abdullah\appsettings.Development\bin\Debug\net10.0\Queue management systme.pdb
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.GeneratedMSBuildEditorConfig.editorconfig
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.AssemblyInfoInputs.cache
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.AssemblyInfo.cs
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.csproj.CoreCompileInputs.cache
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.MvcApplicationPartsAssemblyInfo.cache
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\scopedcss\bundle\Queue management systme.styles.css
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\staticwebassets.build.json
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\staticwebassets.development.json
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\swae.build.ex.cache
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.dll
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\refint\Queue management systme.dll
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.pdb
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\Queue management systme.genruntimeconfig.cache
+C:\Abdullah\appsettings.Development\obj\Debug\net10.0\ref\Queue management systme.dll
